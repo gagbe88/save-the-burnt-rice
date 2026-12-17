@@ -1,8 +1,8 @@
 from pathlib import Path
 
-ENTRY = """1. Turn the heat off and leave the pot open for five minutes, without stirring.
-2. Lift the top rice off in shallow layers with a wide spoon, stopping above the dark crust.
-3. Spread it on a warm plate under a damp cloth for five minutes to lift the burnt smell."""
+ENTRY = """1. Move the pot off the heat, leave it open five minutes, and do not stir.
+2. Lift the top rice off in shallow layers with a wide spoon, stopping well above the dark crust.
+3. Spread it on a warm plate under a clean damp cloth for five minutes to pull out the smoke."""
 
 TARGETS = (Path("/output/entry.txt"), Path("output/entry.txt"))
 
